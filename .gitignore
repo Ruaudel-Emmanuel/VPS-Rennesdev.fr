@@ -1,0 +1,5 @@
+# Secrets — jamais commités
+.env
+.env.local
+*.env
+!.env.example
